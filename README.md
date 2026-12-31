@@ -1,8 +1,8 @@
 # Awesome Self-Speculation
 
-A small, curated list of milestone papers on **self-speculation** for LLM inference: the target model speeds up its own decoding without a separate, independent draft model. Drafts come from its own layers, from heads attached to it, from a compressed version of itself, or from existing text.
+A small, curated list of milestone papers on **self-speculation** for LLM inference and visual generation: the target model speeds up its own decoding without a separate, independent draft model. Drafts come from its own layers, from heads attached to it, from a compressed version of itself, or from existing text.
 
-**23 papers** · last updated **2026-12-30**
+**26 papers** · last updated **2026-12-30**
 
 ## Contents
 
@@ -12,6 +12,7 @@ A small, curated list of milestone papers on **self-speculation** for LLM infere
   - [Layer Skipping, Early Exit & Compression](#layer-skipping-early-exit--compression)
   - [Attached Heads & Multi-Token Prediction](#attached-heads--multi-token-prediction)
   - [Parallel Decoding, N-gram & Retrieval](#parallel-decoding-n-gram--retrieval)
+  - [Visual & Video Generation](#visual--video-generation)
 - [Industry Tech Reports](#industry-tech-reports)
 - [Benchmarks & Evaluation](#benchmarks--evaluation)
 
@@ -68,6 +69,16 @@ No draft network: tokens come from parallel iteration or from matching existing 
 | 2024 | [REST: Retrieval-Based Speculative Decoding](https://arxiv.org/abs/2311.08252) | NAACL 2024 |
 | 2024 | [Break the Sequential Dependency of LLM Inference Using Lookahead Decoding](https://arxiv.org/abs/2402.02057) | ICML 2024 |
 | 2025 | [SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications](https://arxiv.org/abs/2411.04975) | NeurIPS 2025 |
+
+### Visual & Video Generation
+
+Drafts are predicted features, velocities or clean estimates from the model's own denoising process. Verification is usually approximate, not lossless.
+
+| Year | Title | Source |
+|---|---|---|
+| 2025 | [SpeCa: Accelerating Diffusion Transformers with Speculative Feature Caching](https://arxiv.org/abs/2509.11628) | ACM MM 2025 |
+| 2026 | [FlowCast: Trajectory Forecasting for Scalable Zero-Cost Speculative Flow Matching](https://arxiv.org/abs/2602.01329) | ICLR 2026 |
+| 2026 | [Speculative Forcing for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2610.22347) | arXiv |
 
 ## Industry Tech Reports
 
