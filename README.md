@@ -2,14 +2,14 @@
 
 A small, curated list of milestone papers on **self-speculation** for LLM inference and visual generation: the target model speeds up its own decoding without a separate, independent draft model. Drafts come from its own layers, from heads attached to it, from a compressed version of itself, or from existing text.
 
-**26 papers** · last updated **2026-12-30**
+**27 papers** · last updated **2026-12-30**
 
 ## Contents
 
 - [Surveys](#surveys)
 - [Background](#background)
 - [Methods](#methods)
-  - [Layer Skipping, Early Exit & Compression](#layer-skipping-early-exit--compression)
+  - [Layer Skipping, Early Exit, Sparsity & Compression](#layer-skipping-early-exit-sparsity--compression)
   - [Attached Heads & Multi-Token Prediction](#attached-heads--multi-token-prediction)
   - [Parallel Decoding, N-gram & Retrieval](#parallel-decoding-n-gram--retrieval)
   - [Visual & Video Generation](#visual--video-generation)
@@ -34,7 +34,7 @@ General speculative decoding with a separate draft model, which self-speculation
 
 ## Methods
 
-### Layer Skipping, Early Exit & Compression
+### Layer Skipping, Early Exit, Sparsity & Compression
 
 The draft is a cheaper version of the target model itself.
 
@@ -45,6 +45,7 @@ The draft is a cheaper version of the target model itself.
 | 2024 | [Kangaroo: Lossless Self-Speculative Decoding via Double Early Exiting](https://arxiv.org/abs/2404.18911) | NeurIPS 2024 |
 | 2025 | [SWIFT: On-the-Fly Self-Speculative Decoding for LLM Inference Acceleration](https://arxiv.org/abs/2410.06916) | ICLR 2025 |
 | 2025 | [QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache](https://arxiv.org/abs/2502.10424) | ICML 2025 |
+| 2026 | [Accelerating Large-Scale Reasoning Model Inference with Sparse Self-Speculative Decoding](https://arxiv.org/abs/2512.01278) | MLSys 2026 |
 
 ### Attached Heads & Multi-Token Prediction
 
